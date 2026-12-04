@@ -120,9 +120,18 @@ return{
       --  See `:help lsp-config` for information about keys and how to configure
       local servers = {
         clangd = {},
-        gopls = {},
+        gopls = {
+                settings = {
+      	                gopls = {
+        		        analyses = {
+          			        unusedparams = true,
+        			},
+        		staticcheck = true,
+      		        },
+    		},
+  	}, 
         pyright = {},
-        -- rust_analyzer = {},
+	prettier = {},
         --
         -- Some languages (like typescript) have entire language plugins that can be useful:
         --    https://github.com/pmizio/typescript-tools.nvim
