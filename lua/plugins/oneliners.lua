@@ -6,10 +6,6 @@ return{
 	end
     },
     {
-	'vidocqh/auto-indent.nvim',
-	opts = {},
-    },
-    {
 	'tpope/vim-fugitive',
     },
     {
